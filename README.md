@@ -1,14 +1,10 @@
 <p align="center">
-  <img src="./globe.svg" width="100%" alt="Nguyen Truong: rotating globe with skills in orbit" />
+  <img src="./galaxy.svg" width="100%" alt="Nguyen Truong, Android and web developer in Ha Noi" />
 </p>
-
-## Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,html,css,androidstudio,git,github" alt="Java, JavaScript, TypeScript, HTML, CSS, Android Studio, Git, GitHub" />
+  <img src="./solar-system.svg" width="100%" alt="Skills: Java, JavaScript, TypeScript, HTML, CSS, Android, Git, GitHub" />
 </p>
-
-## Contributions
 
 <p align="center">
   <picture>
