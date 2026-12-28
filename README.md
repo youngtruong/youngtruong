@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./galaxy.svg" width="100%" alt="Nguyen Truong, Android and web developer in Ha Noi" />
+  <img src="./galaxy.svg" width="100%" alt="Nguyen Truong, Mobile and web developer in Ha Noi" />
 </p>
 
 <p align="center">
