@@ -16,8 +16,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=#5b3fd6&color_dots=#ebedf5,#c9d2ff,#94a5ff,#7a6cf0,#5b3fd6
+            dist/snake-dark.svg?color_snake=#f4f1ff&color_dots=#12142a,#2b2f6b,#4c56b8,#8a7bf0,#ff9fc4
 
       - name: Push images to the output branch
         env:
