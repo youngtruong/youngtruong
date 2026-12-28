@@ -1,16 +1,18 @@
-## Hi there 👋
+<p align="center">
+  <img src="./globe.svg" width="100%" alt="Nguyen Truong: rotating globe with skills in orbit" />
+</p>
 
-<!--
-**youngtruong/youngtruong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,ts,html,css,androidstudio,git,github" alt="Java, JavaScript, TypeScript, HTML, CSS, Android Studio, Git, GitHub" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/youngtruong/youngtruong/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/youngtruong/youngtruong/output/snake.svg" alt="Snake eating my contribution graph" />
+  </picture>
+</p>
