@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./solar-system.svg" width="100%" alt="Skills: Java, JavaScript, TypeScript, HTML, CSS, Android, Git, GitHub" />
+  <img src="./solar-system.svg" width="100%" alt="Skills: Java, JavaScript, TypeScript, HTML, CSS, Mobile, Git, GitHub" />
 </p>
 
 <p align="center">
