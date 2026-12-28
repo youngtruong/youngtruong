@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="./galaxy.svg" width="100%" alt="Nguyen Truong, Android and web developer in Ha Noi" />
+  <img src="./galaxy.svg" width="100%" alt="Nguyen Truong, mobile developer and IT student in Ha Noi" />
 </p>
  
-<h3 align="center">I build mobile and web apps, and make the video ads that promote them.</h3>
+<h3 align="center">Mobile developer and IT student in Ha Noi, Viet Nam</h3>
  
-- 📱 **Now:** developing Android apps
-- 🎬 **Also:** editing video ads for apps
-- 🎓 **Studying:** marketing at university in Ha Noi
-- 💬 **Ask me about:** Android, React / Next.js, app video ads
+- 📱 **Now:** building mobile apps
+- 🎓 **Studying:** Information Technology at a university in Ha Noi
+- 🌐 **Also work with:** React, Next.js, Node.js
+- 💬 **Ask me about:** Android, SwiftUI, web development
  
 ### Tech I use
  
